@@ -28,7 +28,7 @@ next one.
 
 ### Steam Workshop
 
-Subscribe to the mod on the Steam Workshop https://steamcommunity.com/sharedfiles/filedetails/?id=
+Subscribe to the mod on the Steam Workshop https://steamcommunity.com/sharedfiles/filedetails/?id=3856432809
 
 ### Manual Installation
 
